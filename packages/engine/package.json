@@ -1,0 +1,13 @@
+{
+  "name": "@poker/engine",
+  "version": "0.1.0",
+  "description": "德州扑克权威牌局引擎：零 IO、纯函数、事件溯源",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "UNLICENSED"
+}
